@@ -1,0 +1,28 @@
+# Node modules (if Node.js backend)
+node_modules/
+
+# Python (if Django backend)
+__pycache__/
+*.pyc
+venv/
+env/
+
+# Build files
+dist/
+build/
+
+# Database dumps
+*.sql
+*.db
+
+# System files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Environment config
+.env
+firebase/firebaseConfig.json
+.env
+node_modules/
